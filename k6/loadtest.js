@@ -19,7 +19,7 @@ export const options = {
         'http_req_duration{name:POST /cart}': ['p(95)<500'],
         'http_req_duration{name:GET /cart}': ['p(95)<500'],
         'http_req_duration{name:GET /product (checkout)}': ['p(95)<500'],
-        'http_req_duration{name:POST /cart/checkout}': ['p(95)<5000'],
+        'http_req_duration{name:POST /cart/checkout}': ['p(95)<500'],
         'http_req_duration{name:POST /setCurrency}': ['p(95)<500'],
         'http_req_duration{name:GET /logout}': ['p(95)<500'],
     },
