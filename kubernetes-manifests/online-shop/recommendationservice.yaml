@@ -43,7 +43,7 @@ spec:
             - ALL
           privileged: false
           readOnlyRootFilesystem: true
-        image: registry.vwach.de/recommendationservice:20261013-025819-ada6582 # {"$imagepolicy": "flux-system:recommendationservice"}
+        image: registry.vwach.de/recommendationservice:20261228-223609-a6d3e74 # {"$imagepolicy": "flux-system:recommendationservice"}
         ports:
         - containerPort: 8080
         readinessProbe:
